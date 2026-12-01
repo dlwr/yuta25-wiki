@@ -1,5 +1,5 @@
 {
-  "since": 1795593346,
+  "since": 1796018831,
   "sent": {
     "https://scrapbox.io/yuta25/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%AB": {
       "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%AB": {
@@ -394,6 +394,14 @@
         "status": "no_endpoint",
         "code": null,
         "at": "2026-11-26T08:28:33+09:00",
+        "attempts": 1
+      }
+    },
+    "https://scrapbox.io/yuta25/yuta25": {
+      "https://lh3.googleusercontent.com/a-/AOh14GhTPZrAbn8mMBYPe8ZzhIf5JT2cK67Jo7_SsLowJw=s96-c#.png": {
+        "status": "no_endpoint",
+        "code": null,
+        "at": "2026-12-01T14:33:01+09:00",
         "attempts": 1
       }
     }
