@@ -1,5 +1,5 @@
 {
-  "since": 1796213271,
+  "since": 1796291882,
   "sent": {
     "https://scrapbox.io/yuta25/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%AB": {
       "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%AB": {
@@ -428,6 +428,14 @@
         "status": "no_endpoint",
         "code": null,
         "at": "2026-12-02T21:53:28+09:00",
+        "attempts": 1
+      }
+    },
+    "https://scrapbox.io/yuta25/%E9%AF%9B%E3%81%A8%E9%9B%A8%E3%81%A8%E3%82%86%E3%81%8D%E3%81%8A%E3%82%93%E3%81%AA": {
+      "https://eiga.com/movie/106890/": {
+        "status": "no_endpoint",
+        "code": null,
+        "at": "2026-12-04T02:02:30+09:00",
         "attempts": 1
       }
     }
