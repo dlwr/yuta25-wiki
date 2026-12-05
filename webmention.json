@@ -1,5 +1,5 @@
 {
-  "since": 1796394944,
+  "since": 1796479615,
   "sent": {
     "https://scrapbox.io/yuta25/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%AB": {
       "https://ja.wikipedia.org/wiki/%E3%82%B0%E3%83%83%E3%83%90%E3%82%A4%E3%82%AC%E3%83%BC%E3%83%AB": {
@@ -436,6 +436,14 @@
         "status": "no_endpoint",
         "code": null,
         "at": "2026-12-04T02:02:30+09:00",
+        "attempts": 1
+      }
+    },
+    "https://scrapbox.io/yuta25/TSUTAYA_DISCAS%E3%81%A8GEO%E3%81%A7%E5%AE%85%E9%85%8D%E3%83%AC%E3%83%B3%E3%82%BF%E3%83%AB%E3%81%99%E3%82%8B%E3%82%88%E3%81%86%E3%81%AB%E3%81%AA%E3%81%A3%E3%81%9F": {
+      "https://shine-film.com": {
+        "status": "no_endpoint",
+        "code": null,
+        "at": "2026-12-06T07:09:57+09:00",
         "attempts": 1
       }
     }
